@@ -18,10 +18,10 @@ public class Main {
 
 
 
-        //System.out.println(Arrays.deepToString(board));
+        System.out.println(Arrays.deepToString(board));
 
-        String userInput = scanner.next();
-        //String userInput = "XXXOO__O_";
+        //String userInput = scanner.next();
+        String userInput = "XXXOO__O_";
 
         if (userInput.contains("_") == true) {
             emptySpace = true;
@@ -40,7 +40,7 @@ public class Main {
         board[2][2] = userInput.charAt(7);
         board[2][3] = userInput.charAt(8);
 
-        //System.out.println(Arrays.deepToString(board));
+        System.out.println(Arrays.deepToString(board));
 
         System.out.println("---------");
         for (int i = 0; i < board.length;  i++) {
@@ -69,137 +69,137 @@ public class Main {
 
  */
         int wins = 0;
-     while (true) {
+        while (true) {
 
-         if (userInput.charAt(0) == userInput.charAt(1) && userInput.charAt(1) == userInput.charAt(2)) {
-             wins++;
-             //System.out.println("Row 1 won: char:" + userInput.charAt(0));
+            if (userInput.charAt(0) == userInput.charAt(1) && userInput.charAt(1) == userInput.charAt(2)) {
+                wins++;
+                System.out.println("Row 1 won: char:" + userInput.charAt(0));
 
-            if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-        if (userInput.charAt(3) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(5)) {
-             wins++;
-             //System.out.println("Row 2 won: char:" + userInput.charAt(3));
+            if (userInput.charAt(3) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(5)) {
+                wins++;
+                System.out.println("Row 2 won: char:" + userInput.charAt(3));
 
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-        if (userInput.charAt(6) == userInput.charAt(7) && userInput.charAt(7) == userInput.charAt(8)) {
-             wins++;
-             //System.out.println("Row 3 won: char:" + userInput.charAt(6));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
-         //cols
+            if (userInput.charAt(6) == userInput.charAt(7) && userInput.charAt(7) == userInput.charAt(8)) {
+                wins++;
+                System.out.println("Row 3 won: char:" + userInput.charAt(6));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
+            //cols
 
-        if (userInput.charAt(0) == userInput.charAt(3) && userInput.charAt(3) == userInput.charAt(6)) {
-             wins++;
-             //System.out.println("Col 1 won: char:" + userInput.charAt(0));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+            if (userInput.charAt(0) == userInput.charAt(3) && userInput.charAt(3) == userInput.charAt(6)) {
+                wins++;
+                System.out.println("Col 1 won: char:" + userInput.charAt(0));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-        if (userInput.charAt(1) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(7)) {
-             wins++;
-             //System.out.println("Col 2 won: char:" + userInput.charAt(1));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+            if (userInput.charAt(1) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(7)) {
+                wins++;
+                System.out.println("Col 2 won: char:" + userInput.charAt(1));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-        if (userInput.charAt(2) == userInput.charAt(5) && userInput.charAt(5) == userInput.charAt(8)) {
-             wins++;
-             //System.out.println("Col 3 won: char:" + userInput.charAt(2));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+            if (userInput.charAt(2) == userInput.charAt(5) && userInput.charAt(5) == userInput.charAt(8)) {
+                wins++;
+                System.out.println("Col 3 won: char:" + userInput.charAt(2));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-         //diagonal
+            //diagonal
 
-        if (userInput.charAt(0) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(8)) {
-             wins++;
-             //System.out.println("Diagonal right won: char:" + userInput.charAt(4));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+            if (userInput.charAt(0) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(8)) {
+                wins++;
+                System.out.println("Diagonal right won: char:" + userInput.charAt(4));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 
-        if (userInput.charAt(2) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(6)) {
-             wins++;
-             //System.out.println("Diagonal left won: char:" + userInput.charAt(4));
-             if (userInput.charAt(0) == 'X') {
-                 xWon = true;
-             }
-             else {
-                 oWon = true;
-             }
-         }
+            if (userInput.charAt(2) == userInput.charAt(4) && userInput.charAt(4) == userInput.charAt(6)) {
+                wins++;
+                System.out.println("Diagonal left won: char:" + userInput.charAt(4));
+                if (userInput.charAt(0) == 'X') {
+                    xWon = true;
+                }
+                else {
+                    oWon = true;
+                }
+            }
 //         // draw
 //         if (wins == 0) {
 //             break;
 //         }
 
 
-         // if wins == 0 then game is draw
-         // or its not finished
-          if (wins >= 1 || wins == 0) {
-             break;
-         }
-     }
+            // if wins == 0 then game is draw
+            // or its not finished
+            if (wins >= 1 || wins == 0) {
+                break;
+            }
+        }
 
 
-    //System.out.println("Wins: " + wins);
+        System.out.println("Wins: " + wins);
 
-    if (xTracker - oTracker > 1 || oTracker - xTracker > 1) {
-        System.out.print("Impossible");
-    }
-    else if (wins > 1) {
-        System.out.print("Impossible");
-    }
-    else if (xWon == true) {
-        System.out.print("X wins");
-    }
-    else if (oWon == true) {
-        System.out.print("O wins");
-    }
-    else if (xWon == false && oWon == false && emptySpace == true) {
-        System.out.print("Game not finished");
-    }
-    else if (xWon == false && oWon == false) {
-        System.out.print("Draw");
-    }
-    else {
-        System.out.print("edge case");
-    }
+        if (xTracker - oTracker > 1 || oTracker - xTracker > 1) {
+            System.out.print("Impossible");
+        }
+        else if (wins > 1) {
+            System.out.print("Impossible");
+        }
+        else if (xWon == true) {
+            System.out.print("X wins");
+        }
+        else if (oWon == true) {
+            System.out.print("O wins");
+        }
+        else if (xWon == false && oWon == false && emptySpace == true) {
+            System.out.print("Game not finished");
+        }
+        else if (xWon == false && oWon == false) {
+            System.out.print("Draw");
+        }
+        else {
+            System.out.print("edge case");
+        }
 
 //        for (int i = 0; i < 9; i++) {
 //
@@ -211,7 +211,7 @@ public class Main {
 //            if (userInput.charAt(i) == userInput.charAt(i+3) && userInput.charAt(i+3) == userInput.charAt(count)) {
 //                System.out.print("COl " + i + ": " + userInput.charAt(i) + " = COL " + (i + 3) + ": " + userInput.charAt(i + 3) + " and COL " + (i + 3) + ": " + userInput.charAt(i + 2) + " = COL " + (i + 6) + ": " + userInput.charAt(i + 6));
 //            }
-            //count++;
+        //count++;
 //            }
 //        int count = 0;
 //        for (int i = 0; i < 11; i++) {
@@ -254,7 +254,7 @@ public class Main {
 //        boolean xWon = false,  oWon = false;
 //        for (int i = 0; i < board[0].length; i++) {
 //            if (i  < 4 && i > 0) {
-                //System.out.print(Character.valueOf(board[0][i]) + " ");
+        //System.out.print(Character.valueOf(board[0][i]) + " ");
 //            }
 //            for (int j = 0; j < board[0].length; j++) {
 //
