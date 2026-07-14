@@ -132,7 +132,7 @@ public class Main {
         if (userInput.charAt(2) == userInput.charAt(5) && userInput.charAt(5) == userInput.charAt(8)) {
              wins++;
              //System.out.println("Col 3 won: char:" + userInput.charAt(2));
-             if (userInput.charAt(0) == 'X') {
+             if (userInput.charAt(2) == 'X') {
                  xWon = true;
              }
              else {
