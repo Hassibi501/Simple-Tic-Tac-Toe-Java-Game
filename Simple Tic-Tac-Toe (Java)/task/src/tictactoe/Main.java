@@ -21,7 +21,7 @@ public class Main {
         System.out.println(Arrays.deepToString(board));
 
         //String userInput = scanner.next();
-        String userInput = "XOOOXOXXO";
+        String userInput = "XXXOO__O_";
 
         if (userInput.contains("_") == true) {
             emptySpace = true;
@@ -313,4 +313,3 @@ public class Main {
         scanner.close();
     }
 }
-
