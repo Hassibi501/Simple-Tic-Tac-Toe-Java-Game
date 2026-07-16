@@ -21,7 +21,7 @@ public class Main {
         System.out.println(Arrays.deepToString(board));
 
         //String userInput = scanner.next();
-        String userInput = "XXXOO__O_";
+        String userInput = "_XXOO_OX_";
 
         if (userInput.contains("_") == true) {
             emptySpace = true;
@@ -41,7 +41,6 @@ public class Main {
         board[2][3] = userInput.charAt(8);
 
         System.out.println(Arrays.deepToString(board));
-
         System.out.println("---------");
         for (int i = 0; i < board.length;  i++) {
             for (int j = 0; j < board[0].length; j++) {
@@ -58,6 +57,51 @@ public class Main {
             }
         }
         System.out.println("\n---------");
+
+
+        while (true) {
+            String gameInputStrings = scanner.nextLine();
+
+            if  (!gameInputStrings.matches("\\d\\s\\d")) {
+                System.out.println("You should enter numbers!");
+                continue;
+            }
+            if  (!gameInputStrings.matches("[123]\\s[123]")) {
+                System.out.println("Coordinates should be from 1 to 3!");
+                continue;
+            }
+
+            int cordX = Integer.parseInt(String.valueOf(gameInputStrings.charAt(0)));
+            int cordY = Integer.parseInt(String.valueOf(gameInputStrings.charAt(2)));
+            cordX--; // have to decrees cordX by 1 to access the right rows in board (0,1,2) = (1-1,2-1,3-1)
+
+            if (board[cordX][cordY] != '_') {
+                System.out.println("This cell is occupied! Choose another one!");
+                continue;
+            }
+            board[cordX][cordY] = 'X';
+
+
+            break;
+        }
+        System.out.println("---------");
+        for (int i = 0; i < board.length;  i++) {
+            for (int j = 0; j < board[0].length; j++) {
+                System.out.print(Character.valueOf(board[i][j]) + " ");
+                if (board[i][j] == 'X') {
+                    xTracker++;
+                }
+                if (board[i][j] == 'O') {
+                    oTracker++;
+                }
+            }
+            if (i != board.length-1) {
+                System.out.println();
+            }
+        }
+        System.out.println("\n---------");
+
+
 
 
 /*
