@@ -12,7 +12,7 @@ public class Main {
         int xTracker = 0 , oTracker = 0;
         boolean xWon = false,  oWon = false , emptySpace = false;
 
-        String userInput = scanner.next();
+        String userInput = scanner.nextLine();
         //String userInput = "_XXOO_OX_";
 
         if (userInput.contains("_") == true) {
@@ -49,7 +49,6 @@ public class Main {
         System.out.println("\n---------");
 
         // Basic game interactivity logic
-        scanner.next();
         while (true) {
             String gameInputStrings = scanner.nextLine();
 
@@ -74,6 +73,7 @@ public class Main {
 
             break;
         }
+
         System.out.println("---------");
         for (int i = 0; i < board.length;  i++) {
             for (int j = 0; j < board[0].length; j++) {
